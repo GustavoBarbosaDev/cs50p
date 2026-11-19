@@ -1,3 +1,6 @@
+# Tip Calculator
+# Programa que aceita uma string como entrada e converte para um float, removendo o símbolo de dólar ou porcentagem.
+
 def main():
     dollars = dollars_to_float(input("How much was the meal? "))
     percent = percent_to_float(input("What percentage would you like to tip? "))
